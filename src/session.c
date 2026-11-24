@@ -201,7 +201,8 @@ session_update (void)
       if (whaton2 == 1 && IsBtnPressed ())
         {
           _5x5_startpattern ();
-          whaton = 0;
+          if (!mouse)
+            whaton = 0;
         }
     }
 
