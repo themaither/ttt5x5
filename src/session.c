@@ -158,6 +158,14 @@ session_update (void)
           if (y >= 2 && y<= 34)
             {
               whaton = 1;
+              whaton2 = 0;
+            }
+
+        if (x >= 120 && x <= 120 + 68)
+          if (y >= 2 && y<= 34)
+            {
+              whaton = 1;
+              whaton2 = 1;
             }
 
         if (x >= 200 && x <= 200 + 240)
