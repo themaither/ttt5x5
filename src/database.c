@@ -846,11 +846,100 @@ loadlevel (int id)
       _5x5_interact (3, 4);
       _5x5_interact (4, 4);
       break;
+    case 61:
+      _5x5_interact (4, 0);
+      _5x5_interact (4, 1);
+      _5x5_interact (4, 4);
+      _5x5_interact (3, 4);
+      _5x5_interact (0, 4);
+      _5x5_interact (0, 3);
+      _5x5_interact (0, 0);
+      _5x5_interact (1, 0);
+      break;
+    case 62:
+      _5x5_interact (1, 1);
+      _5x5_interact (1, 0);
+      _5x5_interact (3, 0);
+      _5x5_interact (3, 1);
+      _5x5_interact (4, 3);
+      _5x5_interact (3, 3);
+      _5x5_interact (1, 3);
+      _5x5_interact (0, 3);
+      _5x5_interact (2, 1);
+      break;
+    case 63:
+      _5x5_interact (1, 0);
+      _5x5_interact (0, 1);
+      _5x5_interact (3, 4);
+      _5x5_interact (4, 3);
+      _5x5_interact (4, 0);
+      _5x5_interact (3, 1);
+      _5x5_interact (2, 2);
+      _5x5_interact (1, 3);
+      _5x5_interact (0, 4);
+      break;
+    case 64:
+      _5x5_interact (3, 0);
+      _5x5_interact (4, 0);
+      _5x5_interact (1, 1);
+      _5x5_interact (0, 1);
+      _5x5_interact (3, 2);
+      _5x5_interact (4, 2);
+      _5x5_interact (1, 3);
+      _5x5_interact (0, 3);
+      _5x5_interact (3, 4);
+      _5x5_interact (4, 4);
+      break;
+    case 65:
+      _5x5_interact (3, 1);
+      _5x5_interact (3, 2);
+      _5x5_interact (2, 3);
+      _5x5_interact (2, 4);
+      _5x5_interact (1, 2);
+      _5x5_interact (1, 1);
+      break;
+    case 66:
+      _5x5_interact (3, 1);
+      _5x5_interact (3, 2);
+      _5x5_interact (2, 3);
+      _5x5_interact (2, 4);
+      _5x5_interact (1, 2);
+      _5x5_interact (1, 1);
+      _5x5_interact (0, 3);
+      _5x5_interact (4, 3);
+      break;
+    case 67:
+      _5x5_interact (3, 1);
+      _5x5_interact (3, 0);
+      _5x5_interact (4, 0);
+      _5x5_interact (1, 3);
+      _5x5_interact (1, 4);
+      _5x5_interact (0, 4);
+      break;
+    case 68:
+      _5x5_interact (4, 4);
+      _5x5_interact (2, 4);
+      _5x5_interact (0, 4);
+      _5x5_interact (1, 0);
+      _5x5_interact (3, 0);
+      _5x5_interact (2, 2);
+      break;
+    case 69:
+      _5x5_interact (2, 1);
+      _5x5_interact (3, 1);
+      _5x5_interact (4, 1);
+      _5x5_interact (4, 2);
+      _5x5_interact (4, 3);
+      _5x5_interact (3, 3);
+      _5x5_interact (2, 3);
+      _5x5_interact (1, 1);
+      _5x5_interact (1, 3);
+      break;
     }
 }
 
 int
 levelcount (void)
 {
-  return 60;
+  return 70;
 }
